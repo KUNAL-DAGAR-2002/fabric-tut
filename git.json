@@ -1,0 +1,22 @@
+[
+  {
+    "p_rel_url": "KUNAL-DAGAR-2002/fabric-tut/refs/heads/main/orders.csv",
+    "p_sink_folder": "orders",
+    "p_sink_file": "orders.csv"
+  },
+  {
+    "p_rel_url": "KUNAL-DAGAR-2002/fabric-tut/refs/heads/main/order_details.csv",
+    "p_sink_folder": "order_details",
+    "p_sink_file": "order_details.csv"
+  },
+  {
+    "p_rel_url": "KUNAL-DAGAR-2002/fabric-tut/refs/heads/main/pizza_details.csv",
+    "p_sink_folder": "pizza_details",
+    "p_sink_file": "pizza_details.csv"
+  },
+  {
+    "p_rel_url": "KUNAL-DAGAR-2002/fabric-tut/refs/heads/main/pizza_ingredients_and_categories.csv",
+    "p_sink_folder": "pizza_ingredients_and_categories",
+    "p_sink_file": "pizza_ingredients_and_categories.csv"
+  }
+]
